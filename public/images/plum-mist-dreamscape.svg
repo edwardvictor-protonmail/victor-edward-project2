@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="plum-field" x1="140" y1="0" x2="1650" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21112C"/>
+      <stop offset=".48" stop-color="#382044"/>
+      <stop offset="1" stop-color="#24132F"/>
+    </linearGradient>
+    <radialGradient id="mist-atmosphere" cx="0" cy="0" r="1" gradientTransform="matrix(-380 500 -600 -456 1345 370)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CBB8DF" stop-opacity=".38"/>
+      <stop offset=".55" stop-color="#8C709D" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8C709D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coral-atmosphere" cx="0" cy="0" r="1" gradientTransform="matrix(0 410 -570 0 1660 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF827B" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#FF827B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silk" x1="210" y1="300" x2="1590" y2="910" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CBB8DF" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#DCCBEA" stop-opacity=".18"/>
+      <stop offset=".72" stop-color="#A98CBB" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#FFB2A7" stop-opacity=".02"/>
+    </linearGradient>
+    <linearGradient id="silk-edge" x1="300" y1="510" x2="1620" y2="710" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CBB8DF" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#E9DDF3" stop-opacity=".18"/>
+      <stop offset=".78" stop-color="#FFB2A7" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#FFB2A7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="diffusion" x="-300" y="-250" width="2520" height="1580" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="76"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .045"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <path fill="url(#plum-field)" d="M0 0h1920v1080H0z"/>
+  <path fill="url(#mist-atmosphere)" d="M0 0h1920v1080H0z"/>
+  <path fill="url(#coral-atmosphere)" d="M0 0h1920v1080H0z"/>
+  <g filter="url(#diffusion)">
+    <path d="M-145 802c229-208 434-442 676-374 196 55 266 298 499 293 215-4 368-237 577-244 150-5 253 71 424 190" stroke="url(#silk)" stroke-width="250" stroke-linecap="round"/>
+    <path d="M-140 967c262-177 421-304 645-267 241 39 320 214 553 187 237-28 349-218 569-219 135 0 259 48 427 126" stroke="url(#silk)" stroke-width="190" stroke-linecap="round"/>
+  </g>
+  <path d="M-32 779c240-191 430-376 649-327 198 44 274 265 506 265 214 0 361-205 566-213 118-5 204 40 277 87" stroke="url(#silk-edge)" stroke-width="2"/>
+  <path d="M-20 932c248-155 415-261 630-228 231 36 318 194 548 167 225-27 346-193 552-194 92 0 175 24 263 62" stroke="url(#silk-edge)" stroke-width="1.5"/>
+  <path fill="#E8DCF2" fill-opacity=".028" d="M0 0h1920v1080H0z" filter="url(#grain)"/>
+</svg>
