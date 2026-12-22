@@ -1,6 +1,10 @@
 {
+  "images/plum-mist-dreamscape.svg": {
+    "file": "assets/plum-mist-dreamscape-DtnCtIIw.svg",
+    "src": "images/plum-mist-dreamscape.svg"
+  },
   "resources/css/app.css": {
-    "file": "assets/app-BB5CxXtb.css",
+    "file": "assets/app-B5tKucjH.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",

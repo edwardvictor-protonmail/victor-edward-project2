@@ -92,8 +92,8 @@ foreach (['build', 'images', 'favicon.ico', 'robots.txt'] as $item) {
 
                 if (str_ends_with($entry->getFilename(), '.css')) {
                     $contents = str_replace(
-                        ["url('/images/", 'url(/images/'],
-                        ["url('{$basePath}/images/", 'url('.$basePath.'/images/'],
+                        ["url('/images/", 'url(/images/', "url('/build/", 'url(/build/'],
+                        ["url('{$basePath}/images/", 'url('.$basePath.'/images/', "url('{$basePath}/build/", 'url('.$basePath.'/build/'],
                         $contents
                     );
                 }

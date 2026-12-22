@@ -2665,4 +2665,83 @@ textarea:focus-visible {
         -webkit-backdrop-filter: blur(36px) saturate(190%);
         backdrop-filter: blur(36px) saturate(190%);
     }
+
+    .about-grid,
+    .experience-grid,
+    .about-page-grid,
+    .contact-page-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 380px) {
+    .phone {
+        width: 125px;
+        height: 260px;
+    }
+
+    .phone-left {
+        left: calc(50% - 145px);
+    }
+
+    .phone-right {
+        right: calc(50% - 145px);
+    }
+}
+
+@media (max-width: 360px) {
+    .about h2,
+    .experience h2 {
+        font-size: 40px;
+    }
+
+    .metrics-grid div {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 4px;
+        padding-left: 14px;
+    }
+
+    .metrics-grid strong {
+        margin-left: 0;
+        font-size: 26px;
+    }
+
+    .metrics-grid span {
+        max-width: none;
+        font-size: 11px;
+    }
+
+    .phone {
+        width: 110px;
+        height: 236px;
+        padding: 8px;
+        border-width: 4px;
+    }
+
+    .phone-left {
+        left: calc(50% - 120px);
+        transform: rotate(-3deg);
+    }
+
+    .phone-right {
+        right: calc(50% - 120px);
+        transform: rotate(3deg);
+    }
+
+    .phone-notch {
+        width: 46px;
+        height: 12px;
+        top: 5px;
+    }
+
+    .phone-screen {
+        gap: 9px;
+        padding: 38px 10px 12px;
+    }
+
+    .phone-screen b {
+        font-size: 20px;
+    }
 }
