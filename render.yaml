@@ -1,0 +1,57 @@
+services:
+  - type: web
+    name: victor-edward-project2
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /up
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        generateValue: true
+      - key: APP_URL
+        value: https://victor-edward-project2.onrender.com
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_HOST
+        fromDatabase:
+          name: victor-edward-project2-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: victor-edward-project2-db
+          property: port
+      - key: DB_DATABASE
+        fromDatabase:
+          name: victor-edward-project2-db
+          property: database
+      - key: DB_USERNAME
+        fromDatabase:
+          name: victor-edward-project2-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: victor-edward-project2-db
+          property: password
+      - key: SESSION_DRIVER
+        value: database
+      - key: SESSION_SECURE_COOKIE
+        value: "true"
+      - key: CACHE_STORE
+        value: database
+      - key: QUEUE_CONNECTION
+        value: database
+
+databases:
+  - name: victor-edward-project2-db
+    plan: basic-256mb
+    region: oregon
+    databaseName: victor_edward_project2
+    user: victor_edward_project2
