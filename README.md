@@ -57,3 +57,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## GitHub Pages deployment
+
+GitHub Pages publishes the root of the `main` branch at <https://edwardvictor-protonmail.github.io/victor-edward-project2/>. To regenerate the static pages after changing the site, run `composer install --no-dev`, `npm ci`, `npm run build`, then `PAGES_BASE_URL=https://edwardvictor-protonmail.github.io/victor-edward-project2 php scripts/export-static.php` and commit the generated HTML and assets. The contact page uses an email link in the static export because GitHub Pages does not run the Laravel form handler.

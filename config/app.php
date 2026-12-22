@@ -15,6 +15,8 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
 
+    'static_export' => (bool) env('STATIC_EXPORT', false),
+
     /*
     |--------------------------------------------------------------------------
     | Application Environment
